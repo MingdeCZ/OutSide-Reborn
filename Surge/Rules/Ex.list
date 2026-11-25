@@ -48,13 +48,17 @@ DOMAIN-SUFFIX, huaban.com
 DOMAIN-SUFFIX, volces.com
 DOMAIN-SUFFIX, bitauto.com
 DOMAIN-SUFFIX, reqable.com
+DOMAIN-SUFFIX, alyasset.com
+DOMAIN-SUFFIX, deepseek.com
 DOMAIN-SUFFIX, dittocdn.com
 DOMAIN-SUFFIX, qweather.com
 DOMAIN-SUFFIX, tlivesdk.com
+DOMAIN-SUFFIX, airwallex.com
 DOMAIN-SUFFIX, caiyunapp.com
 DOMAIN-SUFFIX, aliexpress.com
 DOMAIN, servicewechat.com
 DOMAIN, td.fastify.cc
+DOMAIN, fp.2imc.cn
 DOMAIN, images.qmai.cn
 DOMAIN, mmbiz.qpic.cn
 DOMAIN-SUFFIX, picsz.qpic.cn
@@ -66,15 +70,19 @@ DOMAIN, api.neixin.cn
 DOMAIN, bdp-cdn.bkchina.cn
 DOMAIN, ocsp.digicert.cn
 DOMAIN, www.qualcomm.cn
+DOMAIN, fp-it-acc.portal101.cn
 DOMAIN, gtimg.wechatpay.cn
 DOMAIN, payapp.wechatpay.cn
 DOMAIN, tenpay.wechatpay.cn
 DOMAIN-SUFFIX, wxpapp.wechatpay.cn
 DOMAIN, s.yangshipin.cn
 DOMAIN, btrace.yangshipin.cn
+DOMAIN, captcha1.fengkongcloud.cn
+DOMAIN, castatic.fengkongcloud.cn
 DOMAIN, cos-hyper-app.walmartmobile.cn
 DOMAIN, oc-image-tencent.walmartmobile.cn
 DOMAIN-SUFFIX, q.qq.com
+DOMAIN, y.qq.com
 DOMAIN, aq.qq.com
 DOMAIN, im.qq.com
 DOMAIN-SUFFIX, wx.qq.com
@@ -98,6 +106,7 @@ DOMAIN, gamecenter.qq.com
 DOMAIN, static-res.qq.com
 DOMAIN, staticfile.qq.com
 DOMAIN, minipackage.qq.com
+DOMAIN, music.163.com
 DOMAIN, vod.300hu.com
 DOMAIN, jvod.300hu.com
 DOMAIN, tv.apple.com
@@ -126,6 +135,7 @@ DOMAIN, pages.tmall.com
 DOMAIN, ds.alipay.com
 DOMAIN, mdn.alipay.com
 DOMAIN, rds.alipay.com
+DOMAIN, www.alipay.com
 DOMAIN, render.alipay.com
 DOMAIN, tracert.alipay.com
 DOMAIN, mobilegw.alipay.com
@@ -137,6 +147,9 @@ DOMAIN, static-cos-menu.heytea.com
 DOMAIN, heytea-avatar-prod.heytea.com
 DOMAIN, s.koubei.com
 DOMAIN-SUFFIX, im.qcloud.com
+DOMAIN, api.qishui.com
+DOMAIN, www.qishui.com
+DOMAIN, lf-luna.qishui.com
 DOMAIN, 2.taobao.com
 DOMAIN-SUFFIX, m.taobao.com
 DOMAIN, www.taobao.com
@@ -149,6 +162,8 @@ DOMAIN, longcloud.weixin.com
 DOMAIN, shortcloud.weixin.com
 DOMAIN, szilinklong.weixin.com
 DOMAIN, szilinkshort.weixin.com
+DOMAIN, entry.wpscdn.com
+DOMAIN, global-static.wpscdn.com
 DOMAIN-SUFFIX, template.alibaba.com
 DOMAIN, at.idqqimg.com
 DOMAIN, meeting.tencent.com
@@ -231,7 +246,11 @@ DOMAIN, zconfig.alibabausercontent.com
 DOMAIN, grpc.biliapi.net
 DOMAIN, static-cdn.verystar.net
 DOMAIN, xc.mobile3.ccb.cn
+DOMAIN, qn.cache.wpscdn.cn
 DOMAIN, run.prod.cloudbaseapp.cn
+DOMAIN, c.y.qq.com
+DOMAIN, u.y.qq.com
+DOMAIN, u6.y.qq.com
 DOMAIN, cdnimg.3g.qq.com
 DOMAIN, msfwifi.3g.qq.com
 DOMAIN, data.ab.qq.com
@@ -244,6 +263,7 @@ DOMAIN, vectorsdk.map.qq.com
 DOMAIN, overseactrl.map.qq.com
 DOMAIN, cdn3.codesign.qq.com
 DOMAIN, localhost.ptlogin2.qq.com
+DOMAIN, interface.music.163.com
 DOMAIN, init.gc.apple.com
 DOMAIN, configuration.ls.apple.com
 DOMAIN, api.apps.apple.com
@@ -364,6 +384,7 @@ DOMAIN-SUFFIX, sz.gfp.tencent-cloud.com
 DOMAIN, prewxacode.wxqcloud.qq.com.cn
 DOMAIN, configsvr.msf.3g.qq.com
 DOMAIN, ax.init.itunes.apple.com
+DOMAIN, wdl1.pcfg.cache.wpscdn.com
 DOMAIN, gateway-oblivious-cn.qa.v.aaplimg.com
 DOMAIN, gateway-oblivious-cn.prod.v.aaplimg.com
 DOMAIN, appleservices.com.cn.v.aaplimg.com
@@ -723,7 +744,6 @@ DOMAIN-SUFFIX, androidfilehost.com
 DOMAIN-SUFFIX, circle-artifacts.com
 DOMAIN-SUFFIX, cloudflaremirrors.com
 DOMAIN-SUFFIX, cloudflarestorage.com
-DOMAIN-SUFFIX, digitaloceanspaces.com
 DOMAIN, onepluscommunityserver.com
 DOMAIN-SUFFIX, r2.dev
 DOMAIN, ctan.net
@@ -2654,8 +2674,8 @@ DOMAIN-SUFFIX, classix-unlimited.co.uk
 DOMAIN, captive.apple.com
 DOMAIN, hotspot.cslwifi.com
 DOMAIN-SUFFIX, u2.dmhy.org
-DOMAIN, local.adguard.org
-DOMAIN, injections.adguard.org
+# DOMAIN, local.adguard.org
+# DOMAIN, injections.adguard.org
 DOMAIN-SUFFIX, hudbt.hust.edu.cn
 DOMAIN-SUFFIX, bt.neu6.edu.cn
 DOMAIN-KEYWORD, cnki.net

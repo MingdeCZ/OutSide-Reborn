@@ -22,13 +22,13 @@ DOMAIN-SUFFIX, mncdn.com
 DOMAIN, sgupd.com
 DOMAIN, hubapi.com
 DOMAIN-SUFFIX, motiezw.com
-DOMAIN-SUFFIX, snapkit.com
 DOMAIN-SUFFIX, webtype.com
 DOMAIN-SUFFIX, ciciaicdn.com
 DOMAIN, hugeicons.com
 DOMAIN-SUFFIX, capcutcdn-us.com
 DOMAIN-SUFFIX, academia-assets.com
 DOMAIN, typeless-static.com
+DOMAIN-SUFFIX, digitaloceanspaces.com
 DOMAIN-SUFFIX, perplexityusercontent.com
 DOMAIN-SUFFIX, pkg.dev
 DOMAIN, clarkson.edu
@@ -53,6 +53,7 @@ DOMAIN-SUFFIX, mirror2.gnc.am
 DOMAIN, updates.64gr.am
 DOMAIN, kali.itsec.am
 DOMAIN-SUFFIX, mirrors.cu.be
+DOMAIN, cdn.ping0.cc
 DOMAIN, img1.tucang.cc
 DOMAIN, img.boylove.cc
 DOMAIN-SUFFIX, cdn.hf.co
@@ -97,10 +98,12 @@ DOMAIN, mirror.quickhost.uk
 DOMAIN, cdn.electronic.us
 DOMAIN, releases.stash.ws
 DOMAIN, mac-release-static.stash.ws
+DOMAIN, media.arczip.app
 DOMAIN, cdn-fi-1.comaps.app
 DOMAIN, cdn-us-1.comaps.app
 DOMAIN, mapgen-fi-1.comaps.app
 DOMAIN, update.gitfox.app
+DOMAIN, updates.rexnow.app
 DOMAIN, releases.landrop.app
 DOMAIN-SUFFIX, updates.shortcat.app
 DOMAIN, dl.vibeisland.app
@@ -113,6 +116,7 @@ DOMAIN-SUFFIX, cdn.visa.com
 DOMAIN, repo.xtom.com
 DOMAIN, testflight.apple.com
 DOMAIN, extensionupdater.brave.com
+DOMAIN, dl.dbxio.com
 DOMAIN, addins.deepl.com
 DOMAIN, appdownload.deepl.com
 DOMAIN, desktop.figma.com
@@ -127,6 +131,7 @@ DOMAIN, dl.imobie.com
 DOMAIN, img.mfdqsc.com
 DOMAIN-SUFFIX, releases.parcse.com
 DOMAIN, cdimage.ubuntu.com
+DOMAIN, global-tiance.wpscdn.com
 DOMAIN, updates.devmate.com
 DOMAIN, updateinfo.devmate.com
 DOMAIN, dl.gl-inet.com
@@ -158,6 +163,7 @@ DOMAIN-SUFFIX, t3.storageapi.dev
 DOMAIN, ruleset.skk.moe
 DOMAIN-SUFFIX, cdn.hinet.net
 DOMAIN, mirror.hemino.net
+DOMAIN-SUFFIX, cdn.office.net
 DOMAIN-SUFFIX, s3.yandex.net
 DOMAIN, download.amelabs.net
 DOMAIN, mirror.wonchan.net
@@ -209,6 +215,9 @@ DOMAIN, mirror4.twds.com.tw
 DOMAIN, mirror6.twds.com.tw
 DOMAIN, alpha-gnu-org.ip-connect.vn.ua
 DOMAIN, bn.d.miui.com
+DOMAIN, ds.cache.wpscdn.com
+DOMAIN, newdocer.cache.wpscdn.com
+DOMAIN, res-academy.cache.wpscdn.com
 DOMAIN-SUFFIX, s3.eu-central-1.amazonaws.com
 DOMAIN, downloads.marketplace.jetbrains.com
 DOMAIN-SUFFIX, delivery.mp.microsoft.com
@@ -250,18 +259,23 @@ IP-CIDR6, 2a0b:e45:1::/48
 # DOMAIN, micro.rubiconproject.com
 # DOMAIN, reviews-badge.capterra.com
 # DOMAIN, rum-cdn.perfops.net
+# DOMAIN, s3.eu-central-003.backblazeb2.com
+# DOMAIN, s3.us-west-000.backblazeb2.com
+# DOMAIN, s3.us-west-001.backblazeb2.com
 # DOMAIN, s3.us-west-002.backblazeb2.com
+# DOMAIN, s3.us-west-004.backblazeb2.com
 # DOMAIN, www.gstatic.com
 # DOMAIN-SUFFIX, 2mdn.net
 # DOMAIN-SUFFIX, googleadservices.com
+# DOMAIN-SUFFIX, ingest.de.sentry.io
+# DOMAIN-SUFFIX, ingest.sentry.io
+# DOMAIN-SUFFIX, ingest.us.sentry.io
 # DOMAIN-SUFFIX, monitor.azure.com
 # DOMAIN-SUFFIX, scorecardresearch.com
 # DOMAIN-SUFFIX, siteintercept.qualtrics.com
 # DOMAIN-SUFFIX, tiqcdn.com
-# DOMAIN, s3.us-west-000.backblazeb2.com
-# DOMAIN, s3.us-west-001.backblazeb2.com
-# DOMAIN, s3.us-west-004.backblazeb2.com
-# DOMAIN, s3.eu-central-003.backblazeb2.com
+# DOMAIN-WILDCARD, *-intake-*-datadoghq.com
+# DOMAIN-WILDCARD, *-intake.*.datadoghq.com
 DOMAIN, rules.ac
 DOMAIN, vetted.ai
 DOMAIN-SUFFIX, shortpixel.ai
@@ -1530,7 +1544,6 @@ DOMAIN, files.readme.io
 DOMAIN, static.replay.io
 DOMAIN, assets.safing.io
 DOMAIN, cdn.sanity.io
-DOMAIN-SUFFIX, ingest.sentry.io
 DOMAIN, wire.shodan.io
 DOMAIN-SUFFIX, webfe.shopee.io
 DOMAIN, cdn.smooch.io
@@ -4492,8 +4505,6 @@ DOMAIN, img.openshop.com.hk
 DOMAIN, js.nagich.co.il
 DOMAIN, registry.api.cnn.io
 DOMAIN, static-mh.content.disney.io
-DOMAIN-SUFFIX, ingest.de.sentry.io
-DOMAIN-SUFFIX, ingest.us.sentry.io
 DOMAIN-SUFFIX, cdn.manage.runcloud.io
 DOMAIN, assets.mcp.corespeed.io
 DOMAIN, p.dmm.co.jp
@@ -4807,8 +4818,6 @@ DOMAIN-KEYWORD, static.grammarly.com
 DOMAIN-KEYWORD, static.trustpilot.com
 DOMAIN-KEYWORD, vod-adaptive.akamaized.net
 DOMAIN-KEYWORD, web-assets.zendesk
-DOMAIN-WILDCARD, *-intake-*-datadoghq.com
-DOMAIN-WILDCARD, *-intake.*.datadoghq.com
 DOMAIN-WILDCARD, *.fsvod?.com
 DOMAIN-WILDCARD, *.img.*.sendibm?.com
 DOMAIN-WILDCARD, *.kuaikan-cdn?.com

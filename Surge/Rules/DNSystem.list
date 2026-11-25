@@ -1,3 +1,5 @@
+# injections.adguard.org
+# local.adguard.org
 .lan
 .m2m
 .home
@@ -32,8 +34,6 @@ hotspot.cslwifi.com
 console.gl-inet.com
 instant.arubanetworks.com
 setmeup.arubanetworks.com
-local.adguard.org
-injections.adguard.org
 .10.in-addr.arpa
 .254.169.in-addr.arpa
 .16.172.in-addr.arpa

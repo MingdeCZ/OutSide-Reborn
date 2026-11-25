@@ -2,19 +2,23 @@
 # 补充
 DOMAIN-SUFFIX, claude.app
 DOMAIN-SUFFIX, claudestudio.com
-DOMAIN-SUFFIX, claude.new
-DOMAIN-SUFFIX, sillylittleguy.org
+DOMAIN, claude.new
+DOMAIN, sillylittleguy.org
 DOMAIN-SUFFIX, claude.site
 DOMAIN-SUFFIX, labs.google
+DOMAIN, openai-api.arkoselabs.com
+DOMAIN, apple-relay.akamaized.net
+DOMAIN, alkalimakersuite-pa.clients6.google.com
+DOMAIN-SUFFIX, openai.com.cdn.cloudflare.net
 
 # OpenAI
+# DOMAIN-KEYWORD, openai
 # DOMAIN-SUFFIX, oaistatic.com
-# DOMAIN-SUFFIX, openai.com
 DOMAIN-SUFFIX, chat.com
 DOMAIN-SUFFIX, sora.com
+DOMAIN-SUFFIX, openai.com
 DOMAIN-SUFFIX, chatgpt.com
 DOMAIN-SUFFIX, chatgpt.site
-DOMAIN-KEYWORD, openai
 
 # Anthropic
 DOMAIN-SUFFIX, claude.ai
@@ -24,6 +28,7 @@ DOMAIN-SUFFIX, anthropic.com
 IP-ASN, 399358
 
 # 谷歌
+# DOMAIN-KEYWORD, alkalimakersuite-pa.clients6.google.com
 # URL-REGEX, https://www\.google\.com/.*continue=https://gemini\.google\.com.+
 DOMAIN-SUFFIX, g.ai
 DOMAIN-SUFFIX, deepmind.com
@@ -49,7 +54,6 @@ DOMAIN-SUFFIX, generativelanguage.googleapis.com
 DOMAIN-SUFFIX, proactivebackend-pa.googleapis.com
 DOMAIN, ai.google.dev
 DOMAIN, alkalicore-pa.clients6.google.com
-DOMAIN-KEYWORD, alkalimakersuite-pa.clients6.google.com
 
 # 苹果
 # 智能

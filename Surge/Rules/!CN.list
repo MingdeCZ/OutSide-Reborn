@@ -27,9 +27,11 @@ DOMAIN-SUFFIX, gcore.lu
 DOMAIN, uzu.ma
 DOMAIN-SUFFIX, rsms.me
 DOMAIN-SUFFIX, dbku.tv
+DOMAIN-SUFFIX, arczip.app
 DOMAIN-SUFFIX, gitfox.app
 DOMAIN-SUFFIX, macked.app
 DOMAIN-SUFFIX, getnoir.app
+DOMAIN-SUFFIX, getthaw.app
 DOMAIN-SUFFIX, popclip.app
 DOMAIN-SUFFIX, cotypist.app
 DOMAIN-SUFFIX, shortcat.app
@@ -39,6 +41,7 @@ DOMAIN-SUFFIX, scriptable.app
 DOMAIN-SUFFIX, duo.com
 DOMAIN-SUFFIX, ssl.com
 DOMAIN-SUFFIX, twt.com
+DOMAIN-SUFFIX, wps.com
 DOMAIN-SUFFIX, 4kcz.com
 DOMAIN-SUFFIX, f7tk.com
 DOMAIN-SUFFIX, link.com
@@ -46,6 +49,7 @@ DOMAIN-SUFFIX, visa.com
 DOMAIN-SUFFIX, zayo.com
 DOMAIN-SUFFIX, adobe.com
 DOMAIN-SUFFIX, canva.com
+DOMAIN-SUFFIX, dbxio.com
 DOMAIN-SUFFIX, gcore.com
 DOMAIN-SUFFIX, ppnix.com
 DOMAIN-SUFFIX, telia.com
@@ -87,6 +91,7 @@ DOMAIN-SUFFIX, maxmind.com
 DOMAIN-SUFFIX, omdbapi.com
 DOMAIN-SUFFIX, oyunfor.com
 DOMAIN-SUFFIX, sectigo.com
+DOMAIN-SUFFIX, snapkit.com
 DOMAIN-SUFFIX, statsig.com
 DOMAIN-SUFFIX, svgrepo.com
 DOMAIN-SUFFIX, telekom.com
@@ -133,6 +138,7 @@ DOMAIN-SUFFIX, githubnext.com
 DOMAIN-SUFFIX, globalsign.com
 DOMAIN-SUFFIX, grokipedia.com
 DOMAIN-SUFFIX, mastercard.com
+DOMAIN-SUFFIX, musixmatch.com
 DOMAIN-SUFFIX, revenuecat.com
 DOMAIN-SUFFIX, turdigital.com
 DOMAIN-SUFFIX, youxiaohou.com
@@ -147,6 +153,7 @@ DOMAIN-SUFFIX, gslnetworks.com
 DOMAIN-SUFFIX, metademolab.com
 DOMAIN-SUFFIX, nodequality.com
 DOMAIN-SUFFIX, ocsp-certum.com
+DOMAIN-SUFFIX, petitlyrics.com
 DOMAIN-SUFFIX, siftscience.com
 DOMAIN-SUFFIX, compute-pipe.com
 DOMAIN-SUFFIX, lemonsqueezy.com
@@ -182,12 +189,14 @@ DOMAIN, kzz.moe
 DOMAIN, unlock.moe
 DOMAIN-SUFFIX, sa.net
 DOMAIN-SUFFIX, ntt.net
+DOMAIN-SUFFIX, 4wps.net
 DOMAIN-SUFFIX, hkix.net
 DOMAIN-SUFFIX, retn.net
 DOMAIN-SUFFIX, aorta.net
 DOMAIN-SUFFIX, telia.net
 DOMAIN-SUFFIX, as3257.net
 DOMAIN-SUFFIX, as6453.net
+DOMAIN-SUFFIX, lrclib.net
 DOMAIN-SUFFIX, wedata.net
 DOMAIN-SUFFIX, algolia.net
 DOMAIN-SUFFIX, signalr.net
@@ -220,6 +229,7 @@ DOMAIN-SUFFIX, foobar2000.org
 DOMAIN-SUFFIX, sveinbjorn.org
 DOMAIN-SUFFIX, thebigboss.org
 DOMAIN-SUFFIX, alpinelinux.org
+DOMAIN-SUFFIX, musicbrainz.org
 DOMAIN-SUFFIX, collegeboard.org
 DOMAIN-SUFFIX, featuregates.org
 DOMAIN-SUFFIX, appstoreprice.org
@@ -266,6 +276,7 @@ IP-CIDR, 1.1.1.1
 IP-CIDR, 8.8.4.4
 IP-CIDR, 8.8.8.8
 IP-CIDR, 20.93.239.167
+IP-CIDR, 20.189.79.72
 IP-CIDR, 54.65.63.219
 IP-CIDR, 74.125.250.129
 IP-CIDR, 95.111.202.5
@@ -273,6 +284,7 @@ IP-CIDR, 103.229.54.0/23
 IP-CIDR, 104.29.132.119
 IP-CIDR, 162.159.207.0
 IP-CIDR, 193.182.111.0/24
+IP-CIDR, 206.206.82.204
 IP-CIDR, 216.40.84.0/22
 # 待分配 IP 查询
 # DOMAIN-SUFFIX, browserleaks.com
