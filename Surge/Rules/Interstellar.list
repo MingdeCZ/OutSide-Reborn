@@ -86,7 +86,7 @@ IP-CIDR, 114.116.215.110
 IP-CIDR, 116.63.10.31
 IP-CIDR, 122.9.13.79
 IP-CIDR, 122.9.15.129
-# 其它（最后更新：26-11-1）
+# 其它（最后更新：26-12-2）
 DOMAIN-SUFFIX, null
 DOMAIN-SUFFIX, undefined
 DOMAIN-SUFFIX, jpush.cn
@@ -94,7 +94,6 @@ DOMAIN-SUFFIX, jpush.io
 DOMAIN-SUFFIX, getui.com
 DOMAIN-SUFFIX, gepush.com
 DOMAIN-SUFFIX, slackb.com
-DOMAIN-SUFFIX, amplitude.com
 DOMAIN-SUFFIX, easytomessage.com
 DOMAIN-SUFFIX, getui.net
 DOMAIN-SUFFIX, femetrics.qagr.io

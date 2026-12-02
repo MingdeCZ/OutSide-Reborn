@@ -88,6 +88,7 @@ DOMAIN, wechatobsidian.com
 DOMAIN-SUFFIX, mxbc.net
 DOMAIN-SUFFIX, cdntips.net
 DOMAIN-SUFFIX, iguming.net
+DOMAIN, zstatic.net
 DOMAIN-SUFFIX, mcdchina.net
 DOMAIN-SUFFIX, verystar.net
 DOMAIN-SUFFIX, sisyphe.top
@@ -95,6 +96,7 @@ DOMAIN-SUFFIX, ddimg.mobi
 DOMAIN, lookin.work
 DOMAIN, bbs.colg.cn
 DOMAIN, gz-i.lcsignx.com
+DOMAIN, www.huatools.com
 DOMAIN, oss.kuyinyun.com
 DOMAIN, skywall.snowballtech.com
 DOMAIN, cn-fp.apitd.net
@@ -150,7 +152,7 @@ DOMAIN, appleintelligencefeedback.care.apple.com
 # DOMAIN-SUFFIX, fs.microsoft.com
 # DOMAIN-SUFFIX, storeedgefd.dsx.mp.microsoft.com
 DOMAIN-SUFFIX, cn.windowssearch.com
-# 国内常见互联网公司和服务域名（最后更新：26-11-1）
+# 国内常见互联网公司和服务域名（最后更新：26-12-2）
 # DOMAIN-SUFFIX, baidustatic.com
 # DOMAIN-SUFFIX, cdn-go.cn
 # DOMAIN-SUFFIX, cm.steampowered.com
@@ -222,7 +224,6 @@ DOMAIN-SUFFIX, migu.cn
 DOMAIN-SUFFIX, neea.cn
 DOMAIN-SUFFIX, news.cn
 DOMAIN-SUFFIX, oppo.cn
-DOMAIN-SUFFIX, qpic.cn
 DOMAIN-SUFFIX, sina.cn
 DOMAIN-SUFFIX, t3go.cn
 DOMAIN-SUFFIX, west.cn
@@ -441,7 +442,6 @@ DOMAIN-SUFFIX, frdic.com
 DOMAIN-SUFFIX, futu5.com
 DOMAIN-SUFFIX, gaode.com
 DOMAIN-SUFFIX, gitee.com
-DOMAIN-SUFFIX, gtimg.com
 DOMAIN-SUFFIX, honor.com
 DOMAIN-SUFFIX, huxiu.com
 DOMAIN-SUFFIX, hwwt8.com
@@ -588,7 +588,7 @@ DOMAIN, viayoo.com
 DOMAIN-SUFFIX, wangsu.com
 DOMAIN-SUFFIX, webank.com
 DOMAIN-SUFFIX, wegame.com
-DOMAIN-SUFFIX, weixin.com
+DOMAIN, weixin.com
 DOMAIN-SUFFIX, weiyun.com
 DOMAIN-SUFFIX, wpscdn.com
 DOMAIN-SUFFIX, wukong.com

@@ -3,8 +3,8 @@
 #!author = MingdeCZ[https://github.com/MingdeCZ]
 #!homepage =
 #!icon = 
-#!version = 1.2.3
-#!date = 26.11.16
+#!version = 1.2.4
+#!date = 26.12.2
 #!category = N合1
 #!system = ios
 
@@ -241,6 +241,7 @@ http-response-jq ^https://apiz\.trakt\.tv/users/settings '.user.vip = true'
 http-response-jq ^https://api\.pinterest\.com/v3/(?:feeds/home|pins/\d+/related/modules)/\? '.data |= map( select( (has("ad_data") | not) and (.is_promoted == false) ) )'
 
 # 哔哩哔哩净化
+# http-response-jq ^http://[^?]+/resolve\?host=(?:ap[ip]\.bilibili\.com|grpc\.biliapi\.net|api\.live\.bilibili\.com) '.dns[]? |= (.ips = [] | .ttl = 86400)'
 # 首页净化
 http-response-jq ^https://app\.bilibili\.com/x/resource/show/tab/v2\? '.data |= ( .bottom |= (map(select(.name == "首页" or .name == "我的"))) | .tab |= (map(select(.name == "推荐" or .name == "热门"))) )'
 # 我的页面净化
@@ -316,15 +317,6 @@ http-response-jq ^https://zone\.guiderank-app\.com/guiderank-web/app/common/getI
 http-response-jq ^https://api\.m\.jd\.com/client\.action\?functionId=basicConfig '.data |= ( .JDMessage.socketmonitor |= . + { isSocketEstablishedAhead: 0, isSocketReport: 0 } | .JDHttpToolKit.httpdns.httpdns = 0 )'
 http-response-jq ^https://api\.m\.jd\.com/client\.action\?functionId=cart 'del(.cartLocationMap.loc_emptyCartFloor2, .emptyCartRecommendFloor)'
 
-# 拼多多净化（移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心）api.pinduoduo.com
-http-response-jq ^https://api\.pinduoduo\.com/api/alexa/homepage/hub\? 'del(.result.icon_set, .result.search_bar_hot_query, .result.dy_module.irregular_banner_dy, .result.dy_module.recommend_fresh_info) | .result.bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.buffer_bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.all_top_opts |= map(del(.selected_image, .image, .height, .width))'
-http-response-jq ^https://api\.pinduoduo\.com/api/aristotle/order_list_v4\? '.orders |= map(.order_buttons |= map(del(.order_growth_tip)))'
-http-response-jq ^https://api\.pinduoduo\.com/api/caterham/v3/query/order_detail_group\? 'del(.data.goods_list)'
-http-response-jq ^https://api\.pinduoduo\.com/api/oak/integration/render\? 'del(.bottom_section_list, .ui.bottom_section, .ui.live_section.float_info)'
-http-response-jq ^https://api\.pinduoduo\.com/api/philo/personal/hub\? 'del(.monthly_card_entrance, .personal_center_style_v2_vo, .icon_set.icons, .icon_set.top_personal_icons)'
-http-response-jq ^https://api\.pinduoduo\.com/order/ 'del(.marketing_banner_vo, .shipping.banner_above_recommend)'
-http-response-jq ^https://api\.pinduoduo\.com/search\? 'del(.expansion)'
-
 # 美团净化 apimobile.meituan.com, assistify.meituan.com, feedguess.meituan.com, mop.meituan.com, mt-personalcenter.meituan.com
 # 底部菜单栏
 http-response-jq ^https://apimobile\.meituan\.com/aggroup/indexTab 'if (type == "object" and (.data | type) == "object" and (.data.resource | type) == "object" and (.data.resource.tabArea | type) == "array" and (.data.resource.tabArea | any(.[]; type == "object" and .tabName == "homepage")) and (.data.resource.tabArea | any(.[]; type == "object" and .tabName == "mine"))) then .data.resource.tabArea |= map(select((type == "object" and (.tabName == "video" or .tabName == "xiaotuan")) | not)) else . end'
@@ -336,6 +328,15 @@ http-response-jq ^https://feedguess\.meituan\.com/lycoris/scene/(?:gwc_feed1_226
 # 购物车页信息流
 http-response-jq ^https://mop\.meituan\.com/(?:mop/entry/shoppingCartEntry|api/entryModule/startupPicture) 'def clear($k): if type == "object" then (if (.resourcesMap | type) == "object" and (.resourcesMap[$k] | type) == "array" then .resourcesMap[$k] = [] else . end) | (if (.resource | type) == "object" and (.resource[$k] | type) == "array" then .resource[$k] = [] else . end) else . end; (clear("topBannerArea") | clear("startupPicArea")) | if (type == "object" and (.data | type) == "object") then .data |= (clear("topBannerArea") | clear("startupPicArea")) else . end'
 http-response-jq ^https://mt-personalcenter\.meituan\.com/usercenter/display 'if (type == "object" and (.children | type) == "array") then .children |= map(select((type == "object" and .name == "mine_cross_recommend") | not)) else . end'
+
+# 拼多多净化（移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心）api.pinduoduo.com
+http-response-jq ^https://api\.pinduoduo\.com/api/alexa/homepage/hub\? 'del(.result.icon_set, .result.search_bar_hot_query, .result.dy_module.irregular_banner_dy, .result.dy_module.recommend_fresh_info) | .result.bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.buffer_bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.all_top_opts |= map(del(.selected_image, .image, .height, .width))'
+http-response-jq ^https://api\.pinduoduo\.com/api/aristotle/order_list_v4\? '.orders |= map(.order_buttons |= map(del(.order_growth_tip)))'
+http-response-jq ^https://api\.pinduoduo\.com/api/caterham/v3/query/order_detail_group\? 'del(.data.goods_list)'
+http-response-jq ^https://api\.pinduoduo\.com/api/oak/integration/render\? 'del(.bottom_section_list, .ui.bottom_section, .ui.live_section.float_info)'
+http-response-jq ^https://api\.pinduoduo\.com/api/philo/personal/hub\? 'del(.monthly_card_entrance, .personal_center_style_v2_vo, .icon_set.icons, .icon_set.top_personal_icons)'
+http-response-jq ^https://api\.pinduoduo\.com/order/ 'del(.marketing_banner_vo, .shipping.banner_above_recommend)'
+http-response-jq ^https://api\.pinduoduo\.com/search\? 'del(.expansion)'
 
 # 小红书净化
 # 搜索页
@@ -448,10 +449,10 @@ AND, ((URL-REGEX, "^http://.+/amdc/mobileDispatch"), (USER-AGENT, "%E6%B7%98%E5%
 
 [Script]
 # 哔哩哔哩净化（过滤广告、移除交互式弹幕、移除无用功能和链接跟踪参数，增加空降助手以便跳过视频中插入的广告。此插件必须启用 MitM-over-HTTP/2 功能。空降助手是第三方提供的功能，依赖于 Android 版空降助手的服务器数据运作，可能会存在不准确或者失效的问题，此功能与哔哩哔哩官方无关）grpc.biliapi.net, app.bilibili.com, api.bilibili.com
-哔哩哔哩处理 proto.req = type=http-request, pattern=^https://(?:grpc\.biliapi\.net|app\.bilibili\.com)/bilibili\.(?:app\.viewunite\.v1\.View\/View|main\.community\.reply\.v1\.Reply\/MainList)$, script-path = https://github.com/kokoryh/Sparkle/raw/master/dist/bilibili.protobuf.request.js, requires-body = true, max-size = -1, binary-body-mode = true, timeout = 10, argument = "{ "purifyComment": 1, "logLevel": "5" }"
+哔哩哔哩处理 request = type=http-request, pattern=^https://(?:grpc\.biliapi\.net|app\.bilibili\.com)/bilibili\.(?:app\.viewunite\.v1\.View\/View|main\.community\.reply\.v1\.Reply\/MainList)$, script-path = https://github.com/kokoryh/Sparkle/raw/master/dist/bilibili.protobuf.request.js, requires-body = true, max-size = -1, binary-body-mode = true, timeout = 10, argument = "{ "purifyComment": 1, "optimizeCdn": 1, "cdnHost": "upos-sz-mirrorcos.bilivideo.com", "logLevel": "5" }"
 哔哩哔哩空降助手 = type=http-request, pattern=^https://(?:grpc\.biliapi\.net|app\.bilibili\.com)/bilibili\.(?:community\.service\.dm\.v1\.DM/DmSegMobile|app\.view(?:unite)?\.v1\.View/ViewProgress)$, script-path = https://github.com/kokoryh/Sparkle/raw/master/dist/bilibili.protobuf.request.js, requires-body = true, max-size = -1, binary-body-mode = true, timeout = 10, argument = "{ "logLevel": "5" }"
 # 移除交互式弹幕、搜索结果广告
-哔哩哔哩处理 proto.resp = type=http-response, pattern=^https://(?:grpc\.biliapi\.net|app\.bilibili\.com)/bilibili\.(?:app\.(?:show\.v1\.Popular/Index|dynamic\.v2\.Dynamic/DynAll|view(?:unite)?\.v1\.View/(?:View|ViewProgress|RelatesFeed|AIRelateAsync)|playurl\.v1\.PlayURL/PlayView|playerunite\.v1\.Player/PlayViewUnite)|polymer\.app\.search\.v1\.Search/SearchAll|community\.service\.dm\.v1\.DM/DmView|main\.community\.reply\.v1\.Reply/MainList|pgc\.gateway\.player\.v2\.PlayURL/PlayView)$, script-path = https://github.com/kokoryh/Sparkle/raw/master/dist/bilibili.protobuf.response.js, requires-body = true, max-size = -1, binary-body-mode = true, argument = "{ "displayUpList": "auto", "purifyComment": 1, "sponsorBlock": "bilibili.airborne", "logLevel": "5" }"
+哔哩哔哩处理 proto = type=http-response, pattern=^https://(?:grpc\.biliapi\.net|app\.bilibili\.com)/bilibili\.(?:app\.(?:show\.v1\.Popular/Index|dynamic\.v2\.Dynamic/DynAll|view(?:unite)?\.v1\.View/(?:View|ViewProgress|RelatesFeed|AIRelateAsync)|playurl\.v1\.PlayURL/PlayView|playerunite\.v1\.Player/PlayViewUnite)|polymer\.app\.search\.v1\.Search/SearchAll|community\.service\.dm\.v1\.DM/DmView|main\.community\.reply\.v1\.Reply/MainList|pgc\.gateway\.player\.v2\.PlayURL/PlayView)$, script-path = https://github.com/kokoryh/Sparkle/raw/master/dist/bilibili.protobuf.response.js, requires-body = true, max-size = -1, binary-body-mode = true, argument = "{ "displayUpList": "auto", "purifyComment": 1, "sponsorBlock": "bilibili.airborne", "optimizeCdn": 1, "cdnHost": "upos-sz-mirrorcos.bilivideo.com", "logLevel": "5" }"
 
 # 京东去广告 api.m.jd.com
 移除京东广告 = type=http-response, pattern=^https://api\.m\.jd\.com/client\.action\?functionId=(?:deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome), script-path = https://rucu6.pages.dev/Scripts/jingdong.js, requires-body = true
@@ -479,11 +480,11 @@ AND, ((URL-REGEX, "^http://.+/amdc/mobileDispatch"), (USER-AGENT, "%E6%B7%98%E5%
 
 # YouTube 净化（基于稳定版，移除视频、瀑布流、搜索和 Shorts 中的广告，移除底部的上传按钮，增加后台播放、画中画及字幕翻译功能。移除 Music 底部的上传、选段和升级按钮，增加歌词翻译，支持二者的后台播放。需要启用 MitM over HTTP/2 和 QUIC 回退保护。支持 Premium 订阅用户使用。尝试隐藏 Shorts 相关 UI）*.googlevideo.com, youtubei.googleapis.com
 YouTube 去广告 = type=http-request, pattern=^https://youtubei\.googleapis\.com/youtubei/v1/player/ad_break(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/request.js, engine = jsc
-YouTube 响应 = type=http-response, pattern=^https://youtubei\.googleapis\.com/youtubei/v1/(?:navigation/resolve_url|browse|next|player|search|reel/reel_watch_sequence|guide|account/get_setting|get_watch)(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/response.js, requires-body = true, max-size = -1, binary-body-mode = true, argument = "{ "blockUpload": true, "blockShorts": true, "blockGames": true, "blockVerticalLive": true, "jumpAhead": true, "autoHd": false, "blockStore": true, "blockAi": false, "onTheGo": true }"
-YouTube key = type=http-response, pattern=^https://youtubei\.googleapis\.com/youtubei/v1/(?:config|log_event)(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/key.js, requires-body = true, max-size = -1, binary-body-mode = true, engine = jsc
-YouTube ump = type=http-response, pattern=^https?://[\w-]+\.googlevideo\.com/initplayback(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/ump.js, requires-body = true, max-size = -1, binary-body-mode = true, argument = "{ "blockGames": true, "blockVerticalLive": true, "jumpAhead": true, "autoHd": false, "blockStore": true, "blockAi": false, "onTheGo": true }"
-YouTube 初始请求 = type=http-request, pattern=^https?://[\w-]+\.googlevideo\.com/initplayback(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/request.js, requires-body = true, max-size = -1, binary-body-mode = true, engine = jsc
-YouTube 最高画质 = type=http-request, pattern=^https?://[\w-]+\.googlevideo\.com/videoplayback(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/request.js, requires-body = true, max-size = -1, binary-body-mode = true, engine = jsc, argument = "{ "autoHd": false }"
+YouTube 响应 = type=http-response, pattern=^https://youtubei\.googleapis\.com/youtubei/v1/(?:navigation/resolve_url|browse|next|player|search|reel/reel_watch_sequence|guide|account/get_setting|get_watch)(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/response.js, requires-body = true, max-size = 8388608, binary-body-mode = true, argument = "blockUpload=true&blockShorts=true&blockGames=true&blockVerticalLive=true&jumpAhead=true&autoHd=false&blockStore=true&blockAi=false&onTheGo=true"
+YouTube key = type=http-response, pattern=^https://youtubei\.googleapis\.com/youtubei/v1/(?:config|log_event)(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/key.js, requires-body = true, max-size = 4194304, binary-body-mode = true, engine = jsc
+YouTube ump = type=http-response, pattern=^https?://[\w-]+\.googlevideo\.com/initplayback(?!(?!.*[?&](?:rn|ack)=)(?=.*[?&]owc=(?:1|yes)(?:&|$))(?=.*[?&]pai=0(?:&|$)).*[?&]pvi=0(?:&|$))(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/ump.js, requires-body = true, max-size = 8388608, binary-body-mode = true, argument = "blockGames=true&blockVerticalLive=true&jumpAhead=true&autoHd=false&blockStore"=true&blockAi=false&onTheGo=true"
+YouTube 初始请求 = type=http-request, pattern=^https?://[\w-]+\.googlevideo\.com/initplayback(?!(?!.*[?&](?:rn|ack)=)(?=.*[?&]owc=(?:1|yes)(?:&|$))(?=.*[?&]pai=0(?:&|$)).*[?&]pvi=0(?:&|$))(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/request.js, requires-body = true, max-size = 1048576, binary-body-mode = true, engine = jsc, argument = "autoHd=false"
+YouTube 最高画质 = type=http-request, pattern=^https?://[\w-]+\.googlevideo\.com/videoplayback(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/request.js, requires-body = true, max-size = 1048576, binary-body-mode = true, engine = jsc, argument = "autoHd=false"
 YouTube 日志活动 = type=http-request, pattern=^https://youtubei\.googleapis\.com/youtubei/v1/log_event(?:\?.*)?$, script-path = https://github.com/gholts/surge/raw/main/scripts/youtube/request.js, engine = jsc
 
 # @Beta

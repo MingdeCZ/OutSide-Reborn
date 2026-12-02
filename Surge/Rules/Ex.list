@@ -1,32 +1,37 @@
 # 优化/补充
 # DOMAIN, api.map.baidu.com
 # DOMAIN, docrp.weixin.qq.com
+# DOMAIN, docs.gtimg.com
+# DOMAIN, docs2.gtimg.com
 # DOMAIN, guide-acs.m.taobao.com
 # DOMAIN, loc.map.baidu.com
 # DOMAIN, localhost.weixin.qq.com
 # DOMAIN, map.baidu.com
 # DOMAIN, meeting.work.weixin.qq.com
+# DOMAIN, mmbiz.qpic.cn
 # DOMAIN, mp.weixin.qq.com
 # DOMAIN, msgacs.m.taobao.com
 # DOMAIN, orange-dc.m.taobao.com
-# DOMAIN, p.qlogo.cn
 # DOMAIN, pages-fast.m.taobao.com
 # DOMAIN, paydns.weixin.qq.com
-# DOMAIN, qh.qlogo.cn
 # DOMAIN, support.weixin.qq.com
 # DOMAIN, szextshort.weixin.qq.com
 # DOMAIN, szlong.weixin.qq.com
 # DOMAIN, szminorshort.weixin.qq.com
 # DOMAIN, szshort.pay.weixin.qq.com
 # DOMAIN, szshort.weixin.qq.com
-# DOMAIN, thirdqq.qlogo.cn
-# DOMAIN, thirdwx.qlogo.cn
 # DOMAIN, tiga-release-dc.m.taobao.com
 # DOMAIN, trade-acs.m.taobao.com
+# DOMAIN, wdocs-offline.gtimg.com
 # DOMAIN, wetype.weixin.qq.com
+# DOMAIN, wework.qpic.cn
 # DOMAIN, wwcdn.weixin.qq.com
-# DOMAIN, wx.qlogo.cn
+# DOMAIN, wx.gtimg.com
+# DOMAIN-SUFFIX, captcha.gtimg.com
 # DOMAIN-SUFFIX, dingtalk.io
+# DOMAIN-SUFFIX, map.gtimg.com
+# DOMAIN-SUFFIX, picgzc.qpic.cn
+# DOMAIN-SUFFIX, picsz.qpic.cn
 # DOMAIN-SUFFIX, work.weixin.qq.com
 # DOMAIN-SUFFIX, z.weixin.qq.com
 DOMAIN, ip.cn
@@ -34,7 +39,6 @@ DOMAIN-SUFFIX, ktx.cn
 DOMAIN-SUFFIX, pipi.cn
 DOMAIN, qmai.cn
 DOMAIN-SUFFIX, itdog.cn
-DOMAIN-SUFFIX, qlogo.cn
 DOMAIN-SUFFIX, weibo.cn
 DOMAIN-SUFFIX, cdn-go.cn
 DOMAIN, qwenwork.cn
@@ -56,13 +60,12 @@ DOMAIN-SUFFIX, tlivesdk.com
 DOMAIN-SUFFIX, airwallex.com
 DOMAIN-SUFFIX, caiyunapp.com
 DOMAIN-SUFFIX, aliexpress.com
+DOMAIN-SUFFIX, my-imcloud.com
+DOMAIN, voovmeeting.com
 DOMAIN, servicewechat.com
 DOMAIN, td.fastify.cc
 DOMAIN, fp.2imc.cn
 DOMAIN, images.qmai.cn
-DOMAIN, mmbiz.qpic.cn
-DOMAIN-SUFFIX, picsz.qpic.cn
-DOMAIN, wework.qpic.cn
 DOMAIN, i.gtimg.cn
 DOMAIN, iv6.gtimg.cn
 DOMAIN, u.alipay.cn
@@ -81,6 +84,7 @@ DOMAIN, captcha1.fengkongcloud.cn
 DOMAIN, castatic.fengkongcloud.cn
 DOMAIN, cos-hyper-app.walmartmobile.cn
 DOMAIN, oc-image-tencent.walmartmobile.cn
+DOMAIN, docs.dingtalk.io
 DOMAIN-SUFFIX, q.qq.com
 DOMAIN, y.qq.com
 DOMAIN, aq.qq.com
@@ -93,7 +97,6 @@ DOMAIN-SUFFIX, mail.qq.com
 DOMAIN, zhls.qq.com
 DOMAIN, graph.qq.com
 DOMAIN-SUFFIX, qzone.qq.com
-DOMAIN-SUFFIX, video.qq.com
 DOMAIN, dldir1.qq.com
 DOMAIN-SUFFIX, exmail.qq.com
 DOMAIN, minico.qq.com
@@ -125,12 +128,10 @@ DOMAIN-SUFFIX, map.baidu.com
 DOMAIN, www.baidu.com
 DOMAIN, gsp0.baidu.com
 DOMAIN, tieba.baidu.com
-DOMAIN, wx.gtimg.com
-DOMAIN-SUFFIX, map.gtimg.com
-DOMAIN, docs.gtimg.com
-DOMAIN, docs2.gtimg.com
-DOMAIN-SUFFIX, captcha.gtimg.com
-DOMAIN, wdocs-offline.gtimg.com
+DOMAIN, krcs.kugou.com
+DOMAIN, lyrics.kugou.com
+DOMAIN, mobilecdn.kugou.com
+DOMAIN, t2.rnote.com
 DOMAIN, pages.tmall.com
 DOMAIN, ds.alipay.com
 DOMAIN, mdn.alipay.com
@@ -141,6 +142,7 @@ DOMAIN, tracert.alipay.com
 DOMAIN, mobilegw.alipay.com
 DOMAIN, bailingual-assets.alipay.com
 DOMAIN, work.aliyun.com
+DOMAIN, beta-luna.douyin.com
 DOMAIN, go.heytea.com
 DOMAIN, static.heytea.com
 DOMAIN, static-cos-menu.heytea.com
@@ -155,15 +157,9 @@ DOMAIN-SUFFIX, m.taobao.com
 DOMAIN, www.taobao.com
 DOMAIN, ugcdn.taobao.com
 DOMAIN-SUFFIX, video.taobao.com
-DOMAIN, c.weixin.com
-DOMAIN, www.weixin.com
-DOMAIN, work.weixin.com
-DOMAIN, longcloud.weixin.com
-DOMAIN, shortcloud.weixin.com
-DOMAIN, szilinklong.weixin.com
-DOMAIN, szilinkshort.weixin.com
 DOMAIN, entry.wpscdn.com
 DOMAIN, global-static.wpscdn.com
+DOMAIN, m.alibaba.com
 DOMAIN-SUFFIX, template.alibaba.com
 DOMAIN, at.idqqimg.com
 DOMAIN, meeting.tencent.com
@@ -222,9 +218,13 @@ DOMAIN, cdnstatic.tencentcs.com
 DOMAIN, ytk.yuanfudao.com
 DOMAIN, www.dingtalkcs.com
 DOMAIN, secure.globalsign.com
+DOMAIN, fe-s10.rednotecdn.com
+DOMAIN, fe-platform-s10.rednotecdn.com
 DOMAIN, cxbff.sf-express.com
 DOMAIN, www-static.sf-express.com
 DOMAIN, m.taopiaopiao.com
+DOMAIN, api.voovmeeting.com
+DOMAIN, pages.xiaohongshu.com
 DOMAIN, embed.apple-mapkit.com
 DOMAIN, api-cn.apple-mapkit.com
 DOMAIN, cdn-cn.apple-mapkit.com
@@ -237,6 +237,7 @@ DOMAIN, snapshot.apple-mapkit.com
 DOMAIN, opengraph.apple-mapkit.com
 DOMAIN, cdn.dingtalkapps.com
 DOMAIN, bailingual.marmot-cloud.com
+DOMAIN, cloudcache.tencent-cloud.com
 DOMAIN, img.luckincoffeecdn.com
 DOMAIN, img01.luckincoffeecdn.com
 DOMAIN, img04.luckincoffeecdn.com
@@ -244,6 +245,7 @@ DOMAIN, pmall.luckincoffeecdn.com
 DOMAIN, probe.luckincoffeecdn.com
 DOMAIN, zconfig.alibabausercontent.com
 DOMAIN, grpc.biliapi.net
+DOMAIN, s4.zstatic.net
 DOMAIN, static-cdn.verystar.net
 DOMAIN, xc.mobile3.ccb.cn
 DOMAIN, qn.cache.wpscdn.cn
@@ -261,6 +263,7 @@ DOMAIN, tafrtt.map.qq.com
 DOMAIN, confinfo.map.qq.com
 DOMAIN, vectorsdk.map.qq.com
 DOMAIN, overseactrl.map.qq.com
+DOMAIN, updatecdn.meeting.qq.com
 DOMAIN, cdn3.codesign.qq.com
 DOMAIN, localhost.ptlogin2.qq.com
 DOMAIN, interface.music.163.com
@@ -378,6 +381,8 @@ DOMAIN, ct-coe-uat.v.aaplimg.com
 DOMAIN, ct-coe-prod.v.aaplimg.com
 DOMAIN, ct-coe-orchestration.v.aaplimg.com
 DOMAIN, h5.m.goofish.com
+DOMAIN, access.prtc.tencent.com
+DOMAIN, cdn.meeting.tencent.com
 DOMAIN, broadcast.chat.bilibili.com
 DOMAIN, store.storevideos.cdn-apple.com
 DOMAIN-SUFFIX, sz.gfp.tencent-cloud.com
@@ -387,6 +392,7 @@ DOMAIN, ax.init.itunes.apple.com
 DOMAIN, wdl1.pcfg.cache.wpscdn.com
 DOMAIN, gateway-oblivious-cn.qa.v.aaplimg.com
 DOMAIN, gateway-oblivious-cn.prod.v.aaplimg.com
+DOMAIN, quic.corp.wemeet.tencent.com
 DOMAIN, appleservices.com.cn.v.aaplimg.com
 # Steam 下载
 # DOMAIN, steamcdn-a.akamaihd.net
@@ -642,9 +648,12 @@ DOMAIN, redirector.c.chat.google.com
 DOMAIN, redirector.c.mail.google.com
 DOMAIN, redirector.c.pack.google.com
 DOMAIN, redirector.c.play.google.com
-# 国内常见互联网公司和服务全球 CDN（最后更新：26-11-1）
+# 国内常见互联网公司和服务全球 CDN（最后更新：26-12-2）
+DOMAIN-SUFFIX, qpic.cn
+DOMAIN-SUFFIX, qlogo.cn
 DOMAIN-SUFFIX, tbcdn.cn
 DOMAIN-SUFFIX, sinaimg.cn
+DOMAIN-SUFFIX, gtimg.com
 DOMAIN-SUFFIX, hdslb.com
 DOMAIN-SUFFIX, qhimg.com
 DOMAIN-SUFFIX, qhres.com
@@ -658,9 +667,31 @@ DOMAIN-SUFFIX, 360buyimg.com
 DOMAIN-SUFFIX, alipayobjects.com
 DOMAIN-SUFFIX, tx-safety-video.acfun.cn
 DOMAIN-SUFFIX, ali-safety-video.acfun.cn
+DOMAIN-SUFFIX, video.qq.com
+DOMAIN, ntp.aliyun.com
+DOMAIN, ntp1.aliyun.com
+DOMAIN, ntp2.aliyun.com
+DOMAIN, ntp3.aliyun.com
+DOMAIN, ntp4.aliyun.com
+DOMAIN, ntp5.aliyun.com
+DOMAIN, ntp6.aliyun.com
+DOMAIN, ntp7.aliyun.com
+DOMAIN, c.weixin.com
+DOMAIN, www.weixin.com
+DOMAIN, work.weixin.com
+DOMAIN, longcloud.weixin.com
+DOMAIN, shortcloud.weixin.com
+DOMAIN, szilinklong.weixin.com
+DOMAIN, szilinkshort.weixin.com
+DOMAIN-SUFFIX, res.netease.com
+DOMAIN-SUFFIX, cloud.tencent.com
 DOMAIN, registry.npmmirror.com
+DOMAIN, app.jianguoyun.com
+DOMAIN, comet.jianguoyun.com
+DOMAIN, mediastatic.tencent-cloud.com
 DOMAIN-SUFFIX, music.126.net
 DOMAIN, time.xtracloud.net
+DOMAIN-SUFFIX, fp.ps.netease.com
 DOMAIN-WILDCARD, *.qhimgs?.com
 # 软件更新、操作系统等大文件下载（最后更新：26-8-14）
 # DOMAIN, archive.mirror.rafal.ca
@@ -936,7 +967,6 @@ DOMAIN, apache.crihan.fr
 DOMAIN, mirror.its-tps.fr
 DOMAIN, ftp.univ-pau.fr
 DOMAIN, ftp.u-strasbg.fr
-DOMAIN, cpan.mines-albi.fr
 DOMAIN, ctan.mines-albi.fr
 DOMAIN, ftp.u-picardie.fr
 DOMAIN, ubuntu.univ-reims.fr
@@ -1359,7 +1389,6 @@ DOMAIN, centos-stream-distro.1gservers.com
 DOMAIN, downloads.1password.com
 DOMAIN, cache.agilebits.com
 DOMAIN, app-updates.agilebits.com
-DOMAIN-SUFFIX, s3.amazonaws.com
 DOMAIN-SUFFIX, s3-1.amazonaws.com
 DOMAIN-SUFFIX, s3-global.amazonaws.com
 DOMAIN-SUFFIX, s3-ap-east-1.amazonaws.com
@@ -1723,7 +1752,6 @@ DOMAIN, http.kali.org
 DOMAIN, archive.kali.org
 DOMAIN, cdimage.kali.org
 DOMAIN, archive-4.kali.org
-DOMAIN, ftp.ktug.org
 DOMAIN, packages.sury.org
 DOMAIN, mirrors.tino.org
 DOMAIN, kebo.vlsm.org
@@ -1832,7 +1860,6 @@ DOMAIN, repo.sleeping.town
 DOMAIN, cdn-builds.paw.cloud
 DOMAIN, mirrors.bangmod.cloud
 DOMAIN-SUFFIX, cloud-object-storage.appdomain.cloud
-DOMAIN, mirror.thunderhosting.cloud
 DOMAIN-SUFFIX, repo.jing.rocks
 DOMAIN, dl.thorium.rocks
 DOMAIN, mirror.bgp.rodeo
@@ -2295,7 +2322,6 @@ DOMAIN, mirrors.de.sahilister.net
 DOMAIN, mirror.mia.velocihost.net
 DOMAIN, mirror.za.web4africa.net
 DOMAIN, ftp.byfly.by.org
-DOMAIN, mirror.netcologne.de.org
 DOMAIN, ctan.gutenberg.eu.org
 DOMAIN, mirrors.hostingromania.ro.org
 DOMAIN, download.savannah.gnu.org
@@ -2319,7 +2345,6 @@ DOMAIN, mirror.improve.nordlo.cloud
 DOMAIN, ir.ubuntu.sindad.cloud
 DOMAIN, ubuntu.mti.mt.gov.br
 DOMAIN, deb.campolargo.pr.gov.br
-DOMAIN, mirror.library.ucy.ac.cy
 DOMAIN, kartolo.sby.datautama.net.id
 DOMAIN, cdn.ubuntu.repo.cloudeka.id
 DOMAIN, mirror.cse.iitk.ac.in
@@ -2525,6 +2550,8 @@ IP-CIDR6, ::1
 IP-CIDR6, fc00::/7
 IP-CIDR6, fe80::/10
 # 特定需求
+# DOMAIN, injections.adguard.org
+# DOMAIN, local.adguard.org
 # PROCESS-NAME, BaiduNetdisk_mac
 # PROCESS-NAME, BitComet
 # PROCESS-NAME, ClashX
@@ -2674,8 +2701,6 @@ DOMAIN-SUFFIX, classix-unlimited.co.uk
 DOMAIN, captive.apple.com
 DOMAIN, hotspot.cslwifi.com
 DOMAIN-SUFFIX, u2.dmhy.org
-# DOMAIN, local.adguard.org
-# DOMAIN, injections.adguard.org
 DOMAIN-SUFFIX, hudbt.hust.edu.cn
 DOMAIN-SUFFIX, bt.neu6.edu.cn
 DOMAIN-KEYWORD, cnki.net

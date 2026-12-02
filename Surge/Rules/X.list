@@ -50,6 +50,7 @@ DOMAIN, sentry.dodopayments.tech
 DOMAIN, tracking.subway.com.cn
 DOMAIN, sensors.umetrip.com.cn
 DOMAIN, tracking.mcdonalds.com.cn
+DOMAIN, o13855.ingest.sentry.io
 DOMAIN, o64374.ingest.sentry.io
 DOMAIN, log.weixin.qq.com
 DOMAIN, apponline.research.qq.com
@@ -61,10 +62,12 @@ DOMAIN, adattributionservice.itunes.apple.com
 DOMAIN, abroadad.cache.wpscdn.com
 DOMAIN, report.meeting.tencent.com
 DOMAIN-SUFFIX, adashx.ut.dingtalk.com
+DOMAIN, publiclog.zhiyan.tencent-cloud.net
 DOMAIN-SUFFIX, datadog.pool.ntp.org
 DOMAIN, o4507514603831296.ingest.de.sentry.io
 DOMAIN, o33249.ingest.us.sentry.io
 DOMAIN, o1158394.ingest.us.sentry.io
+DOMAIN, o4505075539902464.ingest.us.sentry.io
 DOMAIN, o4508864580091904.ingest.us.sentry.io
 DOMAIN, http-intake.logs.us5.datadoghq.com
 IP-CIDR, 5.28.192.0/21
@@ -337,7 +340,7 @@ DOMAIN-KEYWORD, pglstatp
 DOMAIN-KEYWORD, safebrowsing.
 DOMAIN-KEYWORD, trace.qq.com
 DOMAIN-KEYWORD, trace.video.qq.com
-# 其它补充（最后更新：26-11-1）
+# 其它补充（最后更新：26-12-2）
 # DOMAIN, adstrategy.biz.weibo.com
 # DOMAIN, public.gdtimg.com
 # DOMAIN, union.gdtimg.com
@@ -573,6 +576,7 @@ DOMAIN-SUFFIX, snapads.com
 DOMAIN-SUFFIX, svd-cdn.com
 DOMAIN-SUFFIX, taptica.com
 DOMAIN-SUFFIX, tcxshop.com
+DOMAIN-SUFFIX, teo-rum.com
 DOMAIN-SUFFIX, topitme.com
 DOMAIN-SUFFIX, trackjs.com
 DOMAIN-SUFFIX, viglink.com
@@ -657,6 +661,7 @@ DOMAIN-SUFFIX, adxcel-ec2.com
 DOMAIN-SUFFIX, bright-sdk.com
 DOMAIN-SUFFIX, brightdata.com
 DOMAIN-SUFFIX, buysellads.com
+DOMAIN-SUFFIX, clickiocdn.com
 DOMAIN-SUFFIX, clondclare.com
 DOMAIN-SUFFIX, cramminion.com
 DOMAIN-SUFFIX, githubhelp.com
@@ -1049,7 +1054,6 @@ DOMAIN, beaconcdn.qq.com
 DOMAIN, qring-tms.qq.com
 DOMAIN, adsqqclick.qq.com
 DOMAIN, adstextview.qq.com
-DOMAIN, rcpc-sdk-access.qq.com
 DOMAIN, spro.so.com
 DOMAIN, pixel.wp.com
 DOMAIN, stats.wp.com
@@ -1243,6 +1247,7 @@ DOMAIN, dns2.q2cdn.com
 DOMAIN, haostat.qihoo.com
 DOMAIN, userimg.qunar.com
 DOMAIN-SUFFIX, iadctest.qwapi.com
+DOMAIN-SUFFIX, apm-fe.rnote.com
 DOMAIN, analytics-api.smzdm.com
 DOMAIN-SUFFIX, lu.sogou.com
 DOMAIN-SUFFIX, cpc.sogou.com
@@ -1455,6 +1460,7 @@ DOMAIN-SUFFIX, dingwei.netease.com
 DOMAIN-SUFFIX, ichnaea.netflix.com
 DOMAIN-SUFFIX, ichnaea-web.netflix.com
 DOMAIN-SUFFIX, customerevents.netflix.com
+DOMAIN-SUFFIX, svibeacon.onezapp.com
 DOMAIN-SUFFIX, cdp.postman.com
 DOMAIN-SUFFIX, sca.samsung.com
 DOMAIN-SUFFIX, openapi.samsung.com
@@ -1531,6 +1537,7 @@ DOMAIN, mssdk.zijieapi.com
 DOMAIN-SUFFIX, applog.zijieapi.com
 DOMAIN, tnc3-bjlgy.zijieapi.com
 DOMAIN, cdn.24metrics.com
+DOMAIN-SUFFIX, loggw.alipaydns.com
 DOMAIN, httpdns.bilivideo.com
 DOMAIN-SUFFIX, pixel.byspotify.com
 DOMAIN, ad.caiyunapp.com
@@ -2314,7 +2321,6 @@ DOMAIN-SUFFIX, intake-analytics.wikimedia.org
 DOMAIN-SUFFIX, stat.peng.you
 DOMAIN, grs.dbankcloud.asia
 DOMAIN, script-center.bad.news
-DOMAIN, user.ground.news
 DOMAIN, metrics.beam.cloud
 DOMAIN, cdn.matomo.cloud
 DOMAIN, data.dex.group
@@ -2773,7 +2779,6 @@ DOMAIN, i1.services.social.microsoft.com
 DOMAIN-SUFFIX, corpext.msitadfs.glbdns2.microsoft.com
 DOMAIN, api.ts.feedback.qy.net
 DOMAIN-SUFFIX, telemetry.microsoft.com.nsatc.net
-DOMAIN, onecollector.cloudapp.aria.akadns.net
 DOMAIN, sltint.adv.ott.cibntv.net
 DOMAIN, topapi.cp12.ott.cibntv.net
 DOMAIN, pl.cp31.ott.cibntv.net
@@ -2795,7 +2800,6 @@ DOMAIN, omgmta.play.ott.video.qq.com
 DOMAIN-SUFFIX, ads.prd.ie.internal.unity3d.com
 DOMAIN-SUFFIX, vd.emp.prd.s3.amazonaws.com
 DOMAIN, mtrace.play.cp81.ott.cibntv.net
-DOMAIN, uks.b.prd.ags.trafficmanager.net
 DOMAIN-SUFFIX, vd.contents.prod.eu.s3.amazonaws.com
 DOMAIN, vali.cp31.ott.cibntv.net.302.myalicdn.com
 DOMAIN, ykugc.cp31.ott.cibntv.net.302.myalicdn.com

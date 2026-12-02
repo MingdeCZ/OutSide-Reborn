@@ -17,6 +17,7 @@ DOMAIN-SUFFIX, ghcr.io
 DOMAIN-SUFFIX, mega.io
 DOMAIN-SUFFIX, readwise.io
 DOMAIN, marwan.ma
+DOMAIN-SUFFIX, zmdcdn.me
 DOMAIN-SUFFIX, mega.nz
 DOMAIN-SUFFIX, mncdn.com
 DOMAIN, sgupd.com
@@ -25,6 +26,7 @@ DOMAIN-SUFFIX, motiezw.com
 DOMAIN-SUFFIX, webtype.com
 DOMAIN-SUFFIX, ciciaicdn.com
 DOMAIN, hugeicons.com
+DOMAIN-SUFFIX, panicfiles.com
 DOMAIN-SUFFIX, capcutcdn-us.com
 DOMAIN-SUFFIX, academia-assets.com
 DOMAIN, typeless-static.com
@@ -42,6 +44,7 @@ DOMAIN, freedif.org
 DOMAIN, artfiles.org
 DOMAIN, rubygems.org
 DOMAIN-SUFFIX, ossplanet.org
+DOMAIN-SUFFIX, sbcmirror.org
 DOMAIN-SUFFIX, pythonhosted.org
 DOMAIN, ghgo.xyz
 DOMAIN-SUFFIX, 196000.xyz
@@ -68,6 +71,7 @@ DOMAIN, apt.izzysoft.de
 DOMAIN, comaps.firewall-gateway.de
 DOMAIN, ftp.crihan.fr
 DOMAIN, comaps.openstreetmap.fr
+DOMAIN, download.cue.im
 DOMAIN, download.manus.im
 DOMAIN, go.yaml.in
 DOMAIN, dl.min.io
@@ -77,6 +81,7 @@ DOMAIN, dl.heycue.io
 DOMAIN, dl.pikpak.io
 DOMAIN, cdn.affonso.io
 DOMAIN, pkgs.netbird.io
+DOMAIN, cdn.altstore.io
 DOMAIN, xsrv.moratelindo.io
 DOMAIN, comaps-it1.unfoxo.it
 DOMAIN, mirror.wane.kr
@@ -92,6 +97,7 @@ DOMAIN, icm.edu.pl
 DOMAIN-SUFFIX, s3-website.cloud.ru
 DOMAIN, lysator.liu.se
 DOMAIN, formulae.brew.sh
+DOMAIN, releases.astral.sh
 DOMAIN, kali.darklab.sh
 DOMAIN, mirror.archlinux.tw
 DOMAIN, mirror.quickhost.uk
@@ -99,6 +105,7 @@ DOMAIN, cdn.electronic.us
 DOMAIN, releases.stash.ws
 DOMAIN, mac-release-static.stash.ws
 DOMAIN, media.arczip.app
+DOMAIN, download.arczip.app
 DOMAIN, cdn-fi-1.comaps.app
 DOMAIN, cdn-us-1.comaps.app
 DOMAIN, mapgen-fi-1.comaps.app
@@ -116,6 +123,8 @@ DOMAIN-SUFFIX, cdn.visa.com
 DOMAIN, repo.xtom.com
 DOMAIN, testflight.apple.com
 DOMAIN, extensionupdater.brave.com
+DOMAIN, media-public.canva.com
+DOMAIN, document-export.canva.com
 DOMAIN, dl.dbxio.com
 DOMAIN, addins.deepl.com
 DOMAIN, appdownload.deepl.com
@@ -132,6 +141,9 @@ DOMAIN, img.mfdqsc.com
 DOMAIN-SUFFIX, releases.parcse.com
 DOMAIN, cdimage.ubuntu.com
 DOMAIN, global-tiance.wpscdn.com
+DOMAIN, apt.armbian.com
+DOMAIN, beta.armbian.com
+DOMAIN, github.armbian.com
 DOMAIN, updates.devmate.com
 DOMAIN, updateinfo.devmate.com
 DOMAIN, dl.gl-inet.com
@@ -145,14 +157,19 @@ DOMAIN, mirror2.keiminem.com
 DOMAIN-SUFFIX, mirror.pkgbuild.com
 DOMAIN, assets-tcpviewer.proxyman.com
 DOMAIN, mirror.africloud.com
+DOMAIN-SUFFIX, s3.amazonaws.com
 DOMAIN, boot.arcboxcdn.com
 DOMAIN, release.arcboxcdn.com
+DOMAIN, cdn.etrecheck.com
 DOMAIN, mcr.microsoft.com
 DOMAIN-SUFFIX, update.microsoft.com
 DOMAIN, store.nethunter.com
 DOMAIN, softwareupdate.pilotmoon.com
 DOMAIN, cdn.localizejs.com
 DOMAIN-SUFFIX, asset.mastercard.com
+DOMAIN, sns-web-i10.rednotecdn.com
+DOMAIN, sns-avatar-qc.rednotecdn.com
+DOMAIN, fe-picasso-s10.rednotecdn.com
 DOMAIN, download.technitium.com
 DOMAIN-SUFFIX, cdn.localizeapi.com
 DOMAIN, archive.raspberrypi.com
@@ -218,6 +235,7 @@ DOMAIN, bn.d.miui.com
 DOMAIN, ds.cache.wpscdn.com
 DOMAIN, newdocer.cache.wpscdn.com
 DOMAIN, res-academy.cache.wpscdn.com
+DOMAIN, weboffice-sg.docs.dingtalk.com
 DOMAIN-SUFFIX, s3.eu-central-1.amazonaws.com
 DOMAIN, downloads.marketplace.jetbrains.com
 DOMAIN-SUFFIX, delivery.mp.microsoft.com
@@ -252,7 +270,7 @@ IP-CIDR6, 2a0b:e42:1::/48
 IP-CIDR6, 2a0b:e43:1::/48
 IP-CIDR6, 2a0b:e44:1::/48
 IP-CIDR6, 2a0b:e45:1::/48
-# 国外静态 CDN 资源（最后更新：26-11-1）
+# 国外静态 CDN 资源（最后更新：26-12-2）
 # DOMAIN, api.mixpanel.com
 # DOMAIN, assets.capterra.com
 # DOMAIN, cdn.perfops.net
@@ -276,6 +294,8 @@ IP-CIDR6, 2a0b:e45:1::/48
 # DOMAIN-SUFFIX, tiqcdn.com
 # DOMAIN-WILDCARD, *-intake-*-datadoghq.com
 # DOMAIN-WILDCARD, *-intake.*.datadoghq.com
+# IP-CIDR, 162.159.200.1
+# IP-CIDR, 162.159.200.123
 DOMAIN, rules.ac
 DOMAIN, vetted.ai
 DOMAIN-SUFFIX, shortpixel.ai
@@ -602,7 +622,6 @@ DOMAIN-SUFFIX, ravenjs.com
 DOMAIN-SUFFIX, snzypic.com
 DOMAIN-SUFFIX, sqspcdn.com
 DOMAIN-SUFFIX, stripst.com
-DOMAIN-SUFFIX, teo-rum.com
 DOMAIN-SUFFIX, ttcache.com
 DOMAIN-SUFFIX, ubembed.com
 DOMAIN-SUFFIX, userapi.com
@@ -949,13 +968,13 @@ DOMAIN-SUFFIX, cloudflarestream.com
 DOMAIN-SUFFIX, dolphin-anty-cdn.com
 DOMAIN-SUFFIX, hsbrowserreports.com
 DOMAIN, hubspotonwebflow.com
+DOMAIN, iprsoftwaremedia.com
 DOMAIN-SUFFIX, spreadshirtmedia.com
 DOMAIN-SUFFIX, steamusercontent.com
 DOMAIN-SUFFIX, superfiliate-cdn.com
 DOMAIN-SUFFIX, superhumanstatic.com
 DOMAIN-SUFFIX, thecontentserver.com
 DOMAIN-SUFFIX, chargebeestaticv2.com
-DOMAIN-SUFFIX, claudeusercontent.com
 DOMAIN, conversiongorilla.com
 DOMAIN-SUFFIX, envatousercontent.com
 DOMAIN-SUFFIX, framerusercontent.com
@@ -1003,6 +1022,7 @@ DOMAIN, pkg-size.dev
 DOMAIN-SUFFIX, usercontent.dev
 DOMAIN-SUFFIX, delegated-ipfs.dev
 DOMAIN-SUFFIX, vsmarketplacebadges.dev
+DOMAIN-SUFFIX, butterfly-effect-cdn.dev
 DOMAIN-SUFFIX, cthd.icu
 DOMAIN-SUFFIX, zpicdn.lol
 DOMAIN-SUFFIX, cloudflare.ltd
@@ -1604,7 +1624,6 @@ DOMAIN-SUFFIX, events.backtrace.io
 DOMAIN, img.badgesize.io
 DOMAIN, sandpack-cdn-staging.blazingly.io
 DOMAIN, fast.chameleon.io
-DOMAIN, r2cdn.corespeed.io
 DOMAIN, static.corespeed.io
 DOMAIN, static.getbutton.io
 DOMAIN, media.hachyderm.io
@@ -1785,7 +1804,6 @@ DOMAIN, static.iyf.tv
 DOMAIN, pptstatic.iyf.tv
 DOMAIN, 4gtvimg2.4gtv.tv
 DOMAIN, assets.pscp.tv
-DOMAIN, static.yfsp.tv
 DOMAIN, imgcn.bgmbk.tv
 DOMAIN, imgcn2.bgmbk.tv
 DOMAIN, imgcn3.bgmbk.tv
@@ -1820,6 +1838,7 @@ DOMAIN, st1.zoom.us
 DOMAIN, st2.zoom.us
 DOMAIN, st3.zoom.us
 DOMAIN, file.zoom.us
+DOMAIN, file-paa.zoom.us
 DOMAIN, eu01ccistatic.zoom.us
 DOMAIN, us01ccistatic.zoom.us
 DOMAIN, cdn.donmai.us
@@ -1848,6 +1867,7 @@ DOMAIN, pic.macked.app
 DOMAIN, assets.slater.app
 DOMAIN, bundle.dyn-rev.app
 DOMAIN, videos.elephas.app
+DOMAIN, public.popclip.app
 DOMAIN, assets.airbuddy.app
 DOMAIN, widgets.goaffpro.app
 DOMAIN, cdn.langshop.app
@@ -2046,7 +2066,6 @@ DOMAIN, makerworld.bblmw.com
 DOMAIN, public-cdn.bblmw.com
 DOMAIN, cdn.bfldr.com
 DOMAIN, images.bfmtv.com
-DOMAIN, spotlightimage.biggo.com
 DOMAIN, assets.bnidx.com
 DOMAIN, static.bodor.com
 DOMAIN, variations.brave.com
@@ -2069,8 +2088,6 @@ DOMAIN, asset.chase.com
 DOMAIN, sites.chase.com
 DOMAIN, assets-themes.chess.com
 DOMAIN, img.clerk.com
-DOMAIN, scdn.clerk.com
-DOMAIN, segapi.clerk.com
 DOMAIN, cdn.cliqz.com
 DOMAIN, cdn.corso.com
 DOMAIN, cdn.db-ip.com
@@ -2817,6 +2834,7 @@ DOMAIN, cdn.cr-proxy.com
 DOMAIN, cdn.credible.com
 DOMAIN, script.custobar.com
 DOMAIN, cdn.datacamp.com
+DOMAIN, media.datacamp.com
 DOMAIN, api.dicebear.com
 DOMAIN, avatars.dicebear.com
 DOMAIN, crl3.digicert.com
@@ -3135,6 +3153,7 @@ DOMAIN, cdn.joinhoney.com
 DOMAIN, cdn.joypixels.com
 DOMAIN, images.justwatch.com
 DOMAIN, media.karousell.com
+DOMAIN, static.karousell.com
 DOMAIN, sl3-cdn.karousell.com
 DOMAIN, mweb-cdn.karousell.com
 DOMAIN, images.klipfolio.com
@@ -3455,7 +3474,6 @@ DOMAIN-SUFFIX, csp.withgoogle.com
 DOMAIN, wctour-images.worldchess.com
 DOMAIN, cdn2.abiresearch.com
 DOMAIN, assets.aboutamazon.com
-DOMAIN, showcase.abovemarket.com
 DOMAIN, cdn.amgreatness.com
 DOMAIN, img.applealmond.com
 DOMAIN, f000.backblazeb2.com
@@ -3801,6 +3819,7 @@ DOMAIN, static.killedbygoogle.com
 DOMAIN, na-library.klarnaservices.com
 DOMAIN, media.marshmallow-qa.com
 DOMAIN, assets.media-platform.com
+DOMAIN, assets.monetizationos.com
 DOMAIN, media.nbcconnecticut.com
 DOMAIN, cdn.networklessons.com
 DOMAIN, cdn-forum.networklessons.com
@@ -3877,6 +3896,9 @@ DOMAIN, assets.weather-forecast.com
 DOMAIN, telemetry.1passwordservices.com
 DOMAIN, b5x-sentry.1passwordservices.com
 DOMAIN, nel.bgptools-agent-cf.com
+DOMAIN, assets.claudeusercontent.com
+DOMAIN, static.claudeusercontent.com
+DOMAIN, upload.claudeusercontent.com
 DOMAIN, tour-content-cdn.kellymadisonmedia.com
 DOMAIN, assets.positional-bucket.com
 DOMAIN, media.technologycounter.com
@@ -3899,7 +3921,6 @@ DOMAIN-SUFFIX, ipfs.1-2.dev
 DOMAIN-SUFFIX, marketing.aws.dev
 DOMAIN, cdn.bfe.dev
 DOMAIN, static.bit.dev
-DOMAIN, r2cdn.c7d.dev
 DOMAIN, pkg.csb.dev
 DOMAIN, static.reo.dev
 DOMAIN, cdn.pika.dev
@@ -4065,7 +4086,6 @@ DOMAIN, p.typekit.net
 DOMAIN, use.typekit.net
 DOMAIN, platform-assets.typekit.net
 DOMAIN, social-cdn.vivaldi.net
-DOMAIN, unlimited-cdn.waifu2x.net
 DOMAIN, cdn.writeas.net
 DOMAIN, image.xmanhua.net
 DOMAIN, cdn.yamibuy.net
@@ -4224,8 +4244,6 @@ DOMAIN, static.ietf.org
 DOMAIN, o.n1mp.org
 DOMAIN, image.tmdb.org
 DOMAIN-SUFFIX, pgl.yoyo.org
-DOMAIN, pacdn.500px.org
-DOMAIN, drscdn.500px.org
 DOMAIN, static.arxiv.org
 DOMAIN-SUFFIX, hits.b3log.org
 DOMAIN, static.gnome.org
@@ -4438,6 +4456,7 @@ DOMAIN, static.bit.cloud
 DOMAIN, cdn-static.paw.cloud
 DOMAIN, fscdn.eppo.cloud
 DOMAIN, cdn.tiny.cloud
+DOMAIN, cdn-resize-prod-com.500px.cloud
 DOMAIN, cdn.craft.cloud
 DOMAIN, patterns.hiive.cloud
 DOMAIN, tiles.immich.cloud
@@ -4506,7 +4525,6 @@ DOMAIN, js.nagich.co.il
 DOMAIN, registry.api.cnn.io
 DOMAIN, static-mh.content.disney.io
 DOMAIN-SUFFIX, cdn.manage.runcloud.io
-DOMAIN, assets.mcp.corespeed.io
 DOMAIN, p.dmm.co.jp
 DOMAIN, pics.dmm.co.jp
 DOMAIN, awsimgsrc.dmm.co.jp
@@ -4516,6 +4534,7 @@ DOMAIN, error.rakuten.co.jp
 DOMAIN, web-assets.zendesk.co.jp
 DOMAIN, nav.yumenosora.co.jp
 DOMAIN, resource.video.nimg.jp
+DOMAIN, img.cf.47news.jp
 DOMAIN, parts.blog.livedoor.jp
 DOMAIN, listing-thumbnail.live.nicovideo.jp
 DOMAIN, media.cmx.edu.kg
@@ -4619,6 +4638,7 @@ DOMAIN, hls-svod.itunes.apple.com
 DOMAIN, pkgs.dev.azure.com
 DOMAIN, cdn.search.brave.com
 DOMAIN, imgs.search.brave.com
+DOMAIN, cdn.protect.clerk.com
 DOMAIN, static.cloud.coveo.com
 DOMAIN, cdn.app.fossa.com
 DOMAIN, media.ra.kroll.com
@@ -4859,8 +4879,6 @@ DOMAIN-WILDCARD, video-thumbnail?.liaoningmovie.net
 DOMAIN-WILDCARD, video?-thumbnail?.fc2.com
 DOMAIN-WILDCARD, video?-thumbnail?.liaoningmovie.net
 DOMAIN-WILDCARD, vip-videoprem*-thumbnail?.fc2.com
-IP-CIDR, 162.159.200.1
-IP-CIDR, 162.159.200.123
 IP-CIDR, 185.199.108.0/22
 # Emby
 DOMAIN-SUFFIX, emby.moe

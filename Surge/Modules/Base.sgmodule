@@ -3,8 +3,8 @@
 #!author = MingdeCZ[https://github.com/MingdeCZ]
 #!homepage =
 #!icon = 
-#!version = 1.1.0
-#!date = 26.11.16
+#!version = 1.1.1
+#!date = 26.12.2
 #!category = N合1
 
 [General]
@@ -112,8 +112,8 @@ AND, ((DOMAIN-KEYWORD, tnc, extended-matching), (OR, ((DOMAIN-SUFFIX, capcutapi.
 [Script]
 # @Sub-Store（高级订阅管理工具，无 ability 参数版本，不会爆内存， 如果需要使用指定节点功能 例如[加旗帜脚本或者cname脚本] 可以用带 ability 参数）（需开启 脚本、复写和 MitM 等功能，并指定代理策略，后访问 https://sub.store）（更多脚本信息请自行在 https://github.com/sub-store-org/Sub-Store 中查找）sub.store
 # 主程序 已经去掉 Sub-Store Core 的参数 [, ability = http-client-policy] 不会爆内存，这个参数在 Surge 非常占用内存；如果不需要使用指定节点功能 例如[加旗帜脚本或者 cname 脚本] 则可以使用此脚本
-Sub-Store Core = type=http-request, pattern = ^https?://sub\.store/(?:download|api/(?:preview|sync|(?:utils/node-info))), script-path = https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js, requires-body = true, max-size = -1, timeout = 900
-Sub-Store Simple = type=http-request, pattern = ^https?://sub\.store, script-path = https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-0.min.js, requires-body = true, max-size = -1, timeout = 900
+Sub-Store Core = type=http-request, pattern = ^https?://sub\.store/(?:download|api/(?:preview|sync|(?:utils/node-info))), script-path = https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js, requires-body = true, max-size = -1, timeout = 900, ability = http-client-policy, argument = "cors=https://sub-store.vercel.app,http://substore.stash,https://substore.stash,https://sub.xream.eu.org"
+Sub-Store Simple = type=http-request, pattern = ^https?://sub\.store, script-path = https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-0.min.js, requires-body = true, max-size = -1, timeout = 900, argument = "cors=https://sub-store.vercel.app,http://substore.stash,https://substore.stash,https://sub.xream.eu.org"
 
 # @zZPiglet（更多脚本信息请自行在 https://github.com/zZPiglet/Task/tree/master 中查找）
 # 跳过中间界面，支付宝链接和被封禁淘宝链接进行通知弹窗跳转，在微信中用快照显示被封禁的链接（可选），在微信中进行强制重定向（可选）（iOS/macOS、微信/WeChat 、群聊/扫码均可使用）security.wechat.com, weixin110.qq.com

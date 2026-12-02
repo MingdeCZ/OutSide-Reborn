@@ -1,10 +1,9 @@
-# 最后更新：26-11-1
+# 最后更新：26-12-2
 # 补充
 DOMAIN-SUFFIX, claude.app
 DOMAIN-SUFFIX, claudestudio.com
 DOMAIN, claude.new
 DOMAIN, sillylittleguy.org
-DOMAIN-SUFFIX, claude.site
 DOMAIN-SUFFIX, labs.google
 DOMAIN, openai-api.arkoselabs.com
 DOMAIN, apple-relay.akamaized.net
@@ -25,6 +24,8 @@ DOMAIN-SUFFIX, claude.ai
 DOMAIN-SUFFIX, clau.de
 DOMAIN-SUFFIX, claude.com
 DOMAIN-SUFFIX, anthropic.com
+DOMAIN, claude.site
+DOMAIN, bridge.claudeusercontent.com
 IP-ASN, 399358
 
 # 谷歌
@@ -45,6 +46,7 @@ DOMAIN-SUFFIX, aistudio.google.com
 DOMAIN-SUFFIX, makersuite.google.com
 DOMAIN-SUFFIX, notebooklm.google.com
 DOMAIN, aida.googleapis.com
+DOMAIN, aicode.googleapis.com
 DOMAIN-SUFFIX, geller-pa.googleapis.com
 DOMAIN, aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX, cloudcode-pa.googleapis.com
@@ -54,6 +56,7 @@ DOMAIN-SUFFIX, generativelanguage.googleapis.com
 DOMAIN-SUFFIX, proactivebackend-pa.googleapis.com
 DOMAIN, ai.google.dev
 DOMAIN, alkalicore-pa.clients6.google.com
+DOMAIN, daily-cloudcode-pa.sandbox.googleapis.com
 
 # 苹果
 # 智能
@@ -73,22 +76,6 @@ DOMAIN, news-events.apple.com
 # Grok
 DOMAIN-SUFFIX, x.ai
 DOMAIN-SUFFIX, grok.com
-
-# Kilo
-DOMAIN-SUFFIX, kilo.ai
-DOMAIN-SUFFIX, kiloapps.io
-
-# WindSurf
-DOMAIN, server.codeium.com
-DOMAIN, inference.codeium.com
-DOMAIN, server.self-serve.windsurf.com
-
-# Augment
-DOMAIN-SUFFIX, augment.com
-DOMAIN-SUFFIX, augmentcode.com
-
-# OpenRouter
-DOMAIN, openrouter.ai
 
 # Meta
 DOMAIN-SUFFIX, meta.ai
